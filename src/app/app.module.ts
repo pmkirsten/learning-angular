@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { HttpClientModule } from '@angular/common/http';
 import { MatMenuModule } from '@angular/material/menu';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -24,6 +25,7 @@ registerLocaleData(localeEs);
   ],
   imports: [
     BrowserModule,
+    HttpClientModule,
     AppRoutingModule,
     CustomModuleModule,
     BrowserAnimationsModule,
